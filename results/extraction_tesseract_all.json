@@ -1,0 +1,128 @@
+{
+  "backend": "tesseract",
+  "steps": [
+    "marks",
+    "upscale",
+    "denoise",
+    "deskew",
+    "clahe"
+  ],
+  "n_docs": 182,
+  "classification_acc": 1.0,
+  "sec_per_doc": 0.9342481616428581,
+  "fields": [
+    {
+      "doc": "id_doc",
+      "field": "so_giay_to",
+      "n": 94,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "id_doc",
+      "field": "ho_ten",
+      "n": 94,
+      "exact": 0.9468085106382979,
+      "loose": 0.9893617021276596
+    },
+    {
+      "doc": "id_doc",
+      "field": "ngay_sinh",
+      "n": 94,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "id_doc",
+      "field": "gioi_tinh",
+      "n": 94,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "id_doc",
+      "field": "quoc_tich",
+      "n": 94,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "id_doc",
+      "field": "co_gia_tri_den",
+      "n": 94,
+      "exact": 0.9787234042553191,
+      "loose": 0.9787234042553191
+    },
+    {
+      "doc": "payslip",
+      "field": "cong_ty",
+      "n": 88,
+      "exact": 0.9659090909090909,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "ho_ten",
+      "n": 88,
+      "exact": 0.9659090909090909,
+      "loose": 0.9886363636363636
+    },
+    {
+      "doc": "payslip",
+      "field": "ky_luong",
+      "n": 88,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "luong_co_ban",
+      "n": 88,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "phu_cap",
+      "n": 88,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "khau_tru",
+      "n": 88,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "thuc_linh",
+      "n": 88,
+      "exact": 0.9886363636363636,
+      "loose": 0.9886363636363636
+    }
+  ],
+  "by_level": [
+    {
+      "level": "clean",
+      "n_docs": 46,
+      "all_fields_correct": 1.0
+    },
+    {
+      "level": "low",
+      "n_docs": 46,
+      "all_fields_correct": 1.0
+    },
+    {
+      "level": "medium",
+      "n_docs": 45,
+      "all_fields_correct": 1.0
+    },
+    {
+      "level": "high",
+      "n_docs": 45,
+      "all_fields_correct": 0.9111111111111111
+    }
+  ]
+}

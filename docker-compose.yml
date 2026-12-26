@@ -1,0 +1,26 @@
+# vision (OCR microservice) <- orchestrator API (LangGraph) <- officer UI
+#   cp .env.example .env    # point LOAN_LLM_* at any OpenAI-compatible endpoint
+#   docker compose up --build
+services:
+  vision:
+    build: { context: ., dockerfile: docker/Dockerfile.vision }
+    environment:
+      OCR_BACKEND: tesseract
+    ports: ["8001:8001"]
+
+  api:
+    build: { context: ., dockerfile: docker/Dockerfile.api }
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LOAN_VISION_URL: http://vision:8001
+    ports: ["8080:8080"]
+    depends_on: [vision]
+
+  ui:
+    build: { context: ., dockerfile: docker/Dockerfile.ui }
+    environment:
+      LOAN_API_URL: http://api:8080
+    ports: ["7860:7860"]
+    depends_on: [api]

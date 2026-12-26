@@ -1,0 +1,127 @@
+{
+  "backend": "tesseract",
+  "steps": [
+    "upscale",
+    "denoise",
+    "deskew",
+    "clahe"
+  ],
+  "n_docs": 182,
+  "classification_acc": 1.0,
+  "sec_per_doc": 1.1118839865934003,
+  "fields": [
+    {
+      "doc": "id_doc",
+      "field": "so_giay_to",
+      "n": 94,
+      "exact": 0.9893617021276596,
+      "loose": 0.9893617021276596
+    },
+    {
+      "doc": "id_doc",
+      "field": "ho_ten",
+      "n": 94,
+      "exact": 0.6914893617021277,
+      "loose": 0.7446808510638298
+    },
+    {
+      "doc": "id_doc",
+      "field": "ngay_sinh",
+      "n": 94,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "id_doc",
+      "field": "gioi_tinh",
+      "n": 94,
+      "exact": 0.9893617021276596,
+      "loose": 0.9893617021276596
+    },
+    {
+      "doc": "id_doc",
+      "field": "quoc_tich",
+      "n": 94,
+      "exact": 0.5638297872340425,
+      "loose": 0.5638297872340425
+    },
+    {
+      "doc": "id_doc",
+      "field": "co_gia_tri_den",
+      "n": 94,
+      "exact": 0.44680851063829785,
+      "loose": 0.44680851063829785
+    },
+    {
+      "doc": "payslip",
+      "field": "cong_ty",
+      "n": 88,
+      "exact": 0.9090909090909091,
+      "loose": 0.9204545454545454
+    },
+    {
+      "doc": "payslip",
+      "field": "ho_ten",
+      "n": 88,
+      "exact": 0.7613636363636364,
+      "loose": 0.9318181818181818
+    },
+    {
+      "doc": "payslip",
+      "field": "ky_luong",
+      "n": 88,
+      "exact": 0.7840909090909091,
+      "loose": 0.7840909090909091
+    },
+    {
+      "doc": "payslip",
+      "field": "luong_co_ban",
+      "n": 88,
+      "exact": 0.9886363636363636,
+      "loose": 0.9886363636363636
+    },
+    {
+      "doc": "payslip",
+      "field": "phu_cap",
+      "n": 88,
+      "exact": 1.0,
+      "loose": 1.0
+    },
+    {
+      "doc": "payslip",
+      "field": "khau_tru",
+      "n": 88,
+      "exact": 0.9886363636363636,
+      "loose": 0.9886363636363636
+    },
+    {
+      "doc": "payslip",
+      "field": "thuc_linh",
+      "n": 88,
+      "exact": 0.9772727272727273,
+      "loose": 0.9772727272727273
+    }
+  ],
+  "by_level": [
+    {
+      "level": "clean",
+      "n_docs": 46,
+      "all_fields_correct": 0.9347826086956522
+    },
+    {
+      "level": "low",
+      "n_docs": 46,
+      "all_fields_correct": 0.7608695652173914
+    },
+    {
+      "level": "medium",
+      "n_docs": 45,
+      "all_fields_correct": 0.17777777777777778
+    },
+    {
+      "level": "high",
+      "n_docs": 45,
+      "all_fields_correct": 0.13333333333333333
+    }
+  ]
+}

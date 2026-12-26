@@ -1,0 +1,21 @@
+{
+ "doc_type": "payslip",
+ "lines": [
+  "Công ty: CÔNG TY TNHH LOGISTICS GIẢ LẬP",
+  "Họ và tên: NGÔ THANH HƯƠNG",
+  "Kỳ lương: tháng 11/2026",
+  "Lương cơ bản: 23.205.000",
+  "Phụ cấp: 0",
+  "Khấu trừ BHXH: 2.205.000",
+  "Thực lĩnh: 21.000.000"
+ ],
+ "fields": {
+  "cong_ty": "CÔNG TY TNHH LOGISTICS GIẢ LẬP",
+  "ho_ten": "NGÔ THANH HƯƠNG",
+  "ky_luong": "2026-11",
+  "luong_co_ban": 23205000,
+  "phu_cap": 0,
+  "khau_tru": 2205000,
+  "thuc_linh": 21000000
+ }
+}

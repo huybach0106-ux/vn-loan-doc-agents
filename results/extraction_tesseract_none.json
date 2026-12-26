@@ -1,0 +1,122 @@
+{
+  "backend": "tesseract",
+  "steps": [],
+  "n_docs": 182,
+  "classification_acc": 1.0,
+  "sec_per_doc": 0.37473556134065905,
+  "fields": [
+    {
+      "doc": "id_doc",
+      "field": "so_giay_to",
+      "n": 94,
+      "exact": 0.9787234042553191,
+      "loose": 0.9787234042553191
+    },
+    {
+      "doc": "id_doc",
+      "field": "ho_ten",
+      "n": 94,
+      "exact": 0.723404255319149,
+      "loose": 0.8085106382978723
+    },
+    {
+      "doc": "id_doc",
+      "field": "ngay_sinh",
+      "n": 94,
+      "exact": 0.9574468085106383,
+      "loose": 0.9574468085106383
+    },
+    {
+      "doc": "id_doc",
+      "field": "gioi_tinh",
+      "n": 94,
+      "exact": 0.9574468085106383,
+      "loose": 0.9574468085106383
+    },
+    {
+      "doc": "id_doc",
+      "field": "quoc_tich",
+      "n": 94,
+      "exact": 0.9680851063829787,
+      "loose": 0.9680851063829787
+    },
+    {
+      "doc": "id_doc",
+      "field": "co_gia_tri_den",
+      "n": 94,
+      "exact": 0.9893617021276596,
+      "loose": 0.9893617021276596
+    },
+    {
+      "doc": "payslip",
+      "field": "cong_ty",
+      "n": 88,
+      "exact": 0.75,
+      "loose": 0.75
+    },
+    {
+      "doc": "payslip",
+      "field": "ho_ten",
+      "n": 88,
+      "exact": 0.7272727272727273,
+      "loose": 0.8295454545454546
+    },
+    {
+      "doc": "payslip",
+      "field": "ky_luong",
+      "n": 88,
+      "exact": 0.9431818181818182,
+      "loose": 0.9431818181818182
+    },
+    {
+      "doc": "payslip",
+      "field": "luong_co_ban",
+      "n": 88,
+      "exact": 0.9431818181818182,
+      "loose": 0.9431818181818182
+    },
+    {
+      "doc": "payslip",
+      "field": "phu_cap",
+      "n": 88,
+      "exact": 0.9772727272727273,
+      "loose": 0.9772727272727273
+    },
+    {
+      "doc": "payslip",
+      "field": "khau_tru",
+      "n": 88,
+      "exact": 0.9886363636363636,
+      "loose": 0.9886363636363636
+    },
+    {
+      "doc": "payslip",
+      "field": "thuc_linh",
+      "n": 88,
+      "exact": 0.9772727272727273,
+      "loose": 0.9772727272727273
+    }
+  ],
+  "by_level": [
+    {
+      "level": "clean",
+      "n_docs": 46,
+      "all_fields_correct": 1.0
+    },
+    {
+      "level": "low",
+      "n_docs": 46,
+      "all_fields_correct": 0.9782608695652174
+    },
+    {
+      "level": "medium",
+      "n_docs": 45,
+      "all_fields_correct": 0.7333333333333333
+    },
+    {
+      "level": "high",
+      "n_docs": 45,
+      "all_fields_correct": 0.24444444444444444
+    }
+  ]
+}

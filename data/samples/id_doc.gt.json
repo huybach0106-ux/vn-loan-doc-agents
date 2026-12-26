@@ -1,0 +1,19 @@
+{
+ "doc_type": "id_doc",
+ "lines": [
+  "Số giấy tờ: 088139986987",
+  "Họ và tên: NGÔ THANH HƯƠNG",
+  "Ngày sinh: 11/02/1992",
+  "Giới tính: Nam",
+  "Quốc tịch: Việt Nam",
+  "Có giá trị đến: 22/05/2034"
+ ],
+ "fields": {
+  "so_giay_to": "088139986987",
+  "ho_ten": "NGÔ THANH HƯƠNG",
+  "ngay_sinh": "1992-02-11",
+  "gioi_tinh": "Nam",
+  "quoc_tich": "Việt Nam",
+  "co_gia_tri_den": "2034-05-22"
+ }
+}
